@@ -1,5 +1,7 @@
 # Reunião - 15/05/2025
 
+Memebros adicionados ao Project
+
 - Alterações pequenas (padronização do FE)
 - Configuração dos pipelines de Teste
 - Consertar testes de BE para o pipeline de CI
