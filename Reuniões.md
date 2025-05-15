@@ -4,8 +4,11 @@
 - Configuração dos pipelines de Teste
 - Consertar testes de BE para o pipeline de CI
 
-- Issues: ordem de hierarquia (0-5 em relação a niveis de dependências entre as issues)
+Issues: 
+- ordem de hierarquia (0-5 em relação a niveis de dependências entre as issues)
 - As issues de CDUs nunca são fechadas: criado um log
+- Com o mesmo template
+- Labels por categorias
 
 ENTREGAS ETAPA 1:
 - [X] Registro das partes interessadas​ (Gerência de Projeto)
