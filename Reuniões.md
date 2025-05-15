@@ -10,6 +10,9 @@ Issues:
 - Com o mesmo template
 - Labels por categorias
 
+Var Env:
+- Criadas e chamadas em arquivos de configuração
+
 ENTREGAS ETAPA 1:
 - [X] Registro das partes interessadas​ (Gerência de Projeto)
 - [X] Implantação do produto na nuvem do IFRN (Desenvolvimento Corporativo)
