@@ -1,0 +1,51 @@
+# Reunião - 15/05/2025
+
+- Alterações pequenas (padronização do FE)
+- Configuração dos pipelines de Teste
+- Consertar testes de BE para o pipeline de CI
+
+ENTREGAS ETAPA 1:
+- [X] Registro das partes interessadas​ (Gerência de Projeto)
+- [X] Implantação do produto na nuvem do IFRN (Desenvolvimento Corporativo)
+- [X] Especificação dos casos de teste (Documento)
+
+Em andamento:
+- [ ] Definição do escopo (EAP) ​(Gerência de Projeto)
+- [ ] Análise Heurística (Lista Eureca)
+- [ ] Testes unitários
+
+Adiadas:
+- [ ] Cronograma de marcos ​(Gerência de Projeto)
+
+ENTREGAS ETAPA 2:
+Gerenciamento dos riscos ​(Gerência de Projeto)
+Gerenciamento dos custos ​(Gerência de Projeto)
+Integração Contínua (Desenvolvimento Corporativo)
+Teste de integração
+Planejamento e realização de testes (Testes de Software)
+
+# O que fizemos?
+- [X] Registro das partes interessadas​ (Gerência de Projeto)
+- [X] Implantação do produto na nuvem do IFRN (Desenvolvimento Corporativo)
+- [X] Especificação dos casos de teste (Documento)
+
+
+# Dificuldades?
+
+# O que faremos?
+- [ ] Definição do escopo (EAP) ​(Gerência de Projeto)
+- [ ] Análise Heurística (Lista Eureca)
+- [ ] Testes unitários
+
+Use Cases:
+- Criar usuário (pegar credenciais do SUAP - ver com André Gustavo)
+- Login via API do SUAP
+
+FE:
+- Configurar pipeline (Actions)
+- Criar testes unitários
+
+BE:
+- Já roda com Actions (adaptar os testes: docker exec -t gambdrf python manage.py test)
+
+Arquivo de configuração para CD
