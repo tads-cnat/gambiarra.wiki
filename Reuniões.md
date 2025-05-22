@@ -1,6 +1,7 @@
 # Reunião - 22/05/2025
 
 Criação de conta na AWS;
+Configuração de Instância EC2 e acesso via arquivo .pem
 
 ENTREGAS ETAPA 1 (04/06/2025):
 
