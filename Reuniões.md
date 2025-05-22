@@ -2,6 +2,8 @@
 
 Criação de conta na AWS;
 
+ENTREGAS ETAPA 1 (04/06/2025):
+
 # O que fizemos?
 - [X] Definição do escopo (EAP) ​(Gerência de Projeto)
 - [X] Análise Heurística (Lista Eureca)
@@ -40,9 +42,6 @@ Testes:
 Gerência:
 - [ ] Cronograma de marcos ​(Gerência de Projeto)
 
-
-
-ENTREGAS ETAPA 1 (04/06/2025):
 
 # Reunião - 15/05/2025
 
