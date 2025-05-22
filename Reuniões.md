@@ -1,3 +1,49 @@
+# Reunião - 22/05/2025
+
+Criação de conta na AWS;
+
+# O que fizemos?
+- [X] Definição do escopo (EAP) ​(Gerência de Projeto)
+- [X] Análise Heurística (Lista Eureca)
+- [X] Registro das partes interessadas​ (Gerência de Projeto)
+- [X] Implantação do produto na nuvem do IFRN (Desenvolvimento Corporativo)
+- [X] Especificação dos casos de teste (Documento)
+
+Em andamento
+- [ ] Testes unitários
+- [ ] Cronograma de marcos ​(Gerência de Projeto)
+
+
+# Dificuldades?
+- Implementação da rota SUAP (Documentação da API: OAUTH para login - precisa ter chave da API; pegou exemplo do cliente SUAP no GitHub mas sem sucesso): falar com professores Fellipe Aleixo e André Gustavo
+
+# O que faremos?
+
+DSC:
+
+Use Cases:
+- [ ] Criar usuário (pegar credenciais do SUAP - ver com André Gustavo)
+- [ ] Login via API do SUAP
+
+FE:
+- [ ] Configurar pipeline (Actions)
+- [ ] Criar testes unitários
+
+BE:
+- [ ] Já roda com Actions (adaptar os testes: docker exec -t gambdrf python manage.py test)
+
+Arquivo de configuração para CD
+
+Testes:
+- [ ] Testes unitários
+
+Gerência:
+- [ ] Cronograma de marcos ​(Gerência de Projeto)
+
+
+
+ENTREGAS ETAPA 1 (04/06/2025):
+
 # Reunião - 15/05/2025
 
 Memebros adicionados ao Project
