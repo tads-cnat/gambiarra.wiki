@@ -1,3 +1,41 @@
+# Reunião - 05/06/2025
+
+ENTREGAS ETAPA 1 (04/06/2025):
+- [X] Definição do escopo (EAP) ​(Gerência de Projeto)
+- [X] Análise Heurística (Lista Eureca)
+- [X] Registro das partes interessadas​ (Gerência de Projeto)
+- [X] Implantação do produto na nuvem do IFRN (Desenvolvimento Corporativo)
+- [X] Especificação dos casos de teste (Documento)
+- [X] Testes unitários (FE na E1 e BE na E2)
+- [X] Cronograma de marcos ​(Gerência de Projeto)
+
+# O que fizemos?
+- [ ] Criar usuário
+ - Elaboração do CDU
+FE:
+- [X] Configurar pipeline (Actions)
+- [X] Criar testes unitários
+
+Arquivo de configuração para CD
+BE:
+- [X] Já roda com Actions (adaptar os testes: docker exec -t gambdrf python manage.py test)
+
+# O que faremos?
+Testes:
+- [X] Testes unitários
+
+Gerência:
+- [X] Cronograma de marcos ​(Gerência de Projeto)
+
+DSC:
+Use Cases:
+- [ ] Criar usuário (pegar credenciais do SUAP - ver com André Gustavo)
+ - Elaboração do CDU
+- [ ] Login via API do SUAP
+
+
+
+
 # Reunião - 29/05/2025
 - Lider atual: LG, próxima: Lívia
 - Subiu o BE, organização do ambiente na AWS; FE será iniciado depois
