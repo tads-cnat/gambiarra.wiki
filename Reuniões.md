@@ -1,4 +1,6 @@
 # Reunião - 05/06/2025
+Gerente: LG,e próximo: Lívia
+- Conferimos documentação, implementação de testes, apresentação: Criar diagrama da implantação na nuvem (Front, Back, Docker Hub)
 
 ENTREGAS ETAPA 1 (04/06/2025):
 - [X] Definição do escopo (EAP) ​(Gerência de Projeto)
@@ -9,7 +11,7 @@ ENTREGAS ETAPA 1 (04/06/2025):
 - [X] Testes unitários (FE na E1 e BE na E2)
 - [X] Cronograma de marcos ​(Gerência de Projeto)
 
-# O que fizemos?
+## O que fizemos?
 - [ ] Criar usuário
  - Elaboração do CDU
 FE:
@@ -20,7 +22,9 @@ Arquivo de configuração para CD
 BE:
 - [X] Já roda com Actions (adaptar os testes: docker exec -t gambdrf python manage.py test)
 
-# O que faremos?
+## Dificuldades?
+
+## O que faremos?
 Testes:
 - [X] Testes unitários
 
