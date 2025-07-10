@@ -1,3 +1,17 @@
+# Reunião - 10/07/2025
+ENTREGAS ETAPA 2 (?/07/2025):
+- [ ] Gerenciamento dos riscos ​(Gerência de Projeto)
+- [ ] Gerenciamento dos custos ​(Gerência de Projeto)
+- [ ] Integração Contínua (Desenvolvimento Corporativo)
+- [ ] Teste de integração
+- [ ] Planejamento e realização de testes (Testes de Software)
+
+## O que fizemos?
+## Dificuldades?
+## O que faremos?
+
+# Reunião - 12, 19 e 26/06/2025: Apresentações da E1
+
 # Reunião - 05/06/2025
 Gerente: LG,e próximo: Lívia
 - Conferimos documentação, implementação de testes, apresentação: Criar diagrama da implantação na nuvem (Front, Back, Docker Hub)
