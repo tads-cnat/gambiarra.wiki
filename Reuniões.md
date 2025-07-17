@@ -1,3 +1,24 @@
+# Reunião - 17/07/2025
+ENTREGAS ETAPA 2 (24/07/2025):
+- [X] Cronograma geral do projeto (Gerência de Projeto)
+- [X] Gerenciamento dos riscos ​(Gerência de Projeto)
+- [X] Gerenciamento dos custos ​(Gerência de Projeto)
+- [ ] Integração Contínua (Desenvolvimento Corporativo)
+ - Criação de cluster Kubernetes
+- [ ] Teste de integração (Testes de Software): já fizeram teste de API; cada equipe seleciona 2 outros testes qualitativos para aplicar ao PDS (22/07); avaliação empírica (materializada em relatório final: 31/07) entrevista com 5 pessoas 
+ - 2 testes
+ - Teste de API
+ - Relatório de avaliação empírica
+- [ ] Planejamento e realização de testes (Testes de Software)
+
+## O que fizemos?
+## Dificuldades?
+## O que faremos?
+- [ ] Integração Contínua (Desenvolvimento Corporativo)
+- [ ] Teste: integração, planejamento
+
+
+
 # Reunião - 10/07/2025
 ENTREGAS ETAPA 2 (24/07/2025):
 - [ ] Cronograma geral do projeto (Gerência de Projeto)
