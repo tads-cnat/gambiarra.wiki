@@ -1,3 +1,6 @@
+# Reunião - 24/07/2025
+Instruções prévias para a apresentação no WTADS
+
 # Reunião - 17/07/2025
 ENTREGAS ETAPA 2 (24/07/2025):
 - [X] Cronograma geral do projeto (Gerência de Projeto)
